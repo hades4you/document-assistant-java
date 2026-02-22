@@ -1,0 +1,8 @@
+Web development focuses on building and maintaining websites and web applications.
+It involves frontend technologies like HTML, CSS, and JavaScript for user interfaces.
+Backend development handles server logic, databases, and APIs.
+Frameworks such as React and Express improve development efficiency.
+Web applications must be responsive across different devices and screen sizes.
+Performance optimization plays a key role in user experience.
+Security is essential to protect user data and prevent attacks.
+Modern web development emphasizes scalability and maintainability.
