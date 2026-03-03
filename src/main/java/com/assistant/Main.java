@@ -9,7 +9,7 @@ class Main {
             return;
         }
 
-        System.out.println("AI Document Reader");
+        System.out.println("AI Document Reader\n");
 
         String filePath = args[0];
 
@@ -17,9 +17,9 @@ class Main {
 
         try {
             String content = FileReaderUtil.readFile(filePath);
-            System.out.println("File Content :-\n" + content);
+            System.out.println("\nFile Content :-\n" + content);
             String summary = AIService.summarize(content);
-            System.out.println("File Summary :-\n" + summary);
+            System.out.println("\nFile Summary :-\n" + summary);
         } catch(Exception e) {
             System.out.println("Error Reading File : " + e.getMessage());
         }

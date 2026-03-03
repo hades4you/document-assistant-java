@@ -9,7 +9,7 @@ class AIService {
 
     // Change IP if Ollama runs on another machine
     private static final String OLLAMA_URL =
-            "http://localhost:11434/api/generate";
+            "http://192.168.1.6:11434/api/generate";
 
     public static String summarize(String text) throws Exception {
 
@@ -29,8 +29,12 @@ class AIService {
                 .POST(HttpRequest.BodyPublishers.ofString(requestBody))
                 .build();
 
+        System.out.println("\nConnection Established with LLM Model\n");
+        System.out.println("Processing...\n");
+
         HttpResponse<String> response =
                 client.send(request, HttpResponse.BodyHandlers.ofString());
+                
 
         return extractResponse(response.body());
     }
